@@ -5,3 +5,9 @@
 5. Press F7 to build.
 6. Connect your AR.Drone.
 7. Press F5 to run the program.
+
+AR.Drone 1.0
+![AR.Drone 1.0 camera image](http://blog-imgs-45.fc2.com/p/u/k/pukulab/qvga.jpg)
+
+AR.Drone 2.0
+![AR.Drone 2.0 camera image](http://blog-imgs-45.fc2.com/p/u/k/pukulab/360p.jpg)
