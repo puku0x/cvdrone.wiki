@@ -8,5 +8,4 @@ Features:
 
 You can build and play around with OpenCV immediately.
 
-Best regards,
-puku in laboratory
+Have fun !
