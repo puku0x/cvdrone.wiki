@@ -6,8 +6,12 @@ Let's start developing with CV Drone !
 
 2. Extract Zip file in any directory.
 
+ ![Extract CV Drone](http://blog-imgs-45.fc2.com/p/u/k/pukulab/extract_cvdrone.jpg)
 
 3. Open .\build\vs20xx\test.sln.
+
+ ![Extract CV Drone](http://blog-imgs-45.fc2.com/p/u/k/pukulab/build_folder.jpg)
+
 4. Press F7 to build. "Release" build is recommended.
 
  ![Release build](http://blog-imgs-45.fc2.com/p/u/k/pukulab/release_build.jpg)
