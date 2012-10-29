@@ -81,6 +81,7 @@ This page introduces the APIs of CV Drone.
 
 ### ARDrone::resetEmergency(void)
 * Reset the emergency stop.
+* Not recommended.
 
 ### ARDrone::resetWatchDog(void)
 * Reset the Watch-Dog.
