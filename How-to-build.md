@@ -1,12 +1,19 @@
 Let's start developing with CV Drone !
 
-1. Download CV Drone.
+1. Download CV Drone from "Code" page.
+
+ ![Download from github](http://blog-imgs-45.fc2.com/p/u/k/pukulab/download_cvdrone.jpg)
+
 2. Extract Zip file in any directory.
-3. Go to .\build\vs20xx.
-4. Open test.sln.
-5. Press F7 to build.
-6. Connect your AR.Drone.
-7. Press F5 to run the program.
+
+
+3. Open .\build\vs20xx\test.sln.
+4. Press F7 to build. "Release" build is recommended.
+
+ ![Release build](http://blog-imgs-45.fc2.com/p/u/k/pukulab/release_build.jpg)
+
+5. Connect your AR.Drone.
+6. Press F5 to run the program.
 
 Here is a camera image of AR.Drone 1.0
 
