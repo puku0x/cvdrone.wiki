@@ -11,3 +11,8 @@ You can build and play around with OpenCV immediately.
 ![AR.Drone 2.0](http://blog-imgs-45.fc2.com/p/u/k/pukulab/ardrone.jpg)
 
 Have fun !
+
+
+* Concepts
+* [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
+* [APIs](https://github.com/puku0x/cvdrone/wiki/APIs)
