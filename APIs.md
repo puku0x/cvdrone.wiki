@@ -85,3 +85,10 @@ This page introduces the APIs of CV Drone.
 ### ARDrone::resetWatchDog(void)
 * Reset the Watch-Dog.
 * Not recommended.
+
+More details are in ardrone.h.
+
+
+* [Concepts](https://github.com/puku0x/cvdrone/wiki/Concepts)
+* [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
+* APIs
