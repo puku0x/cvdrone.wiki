@@ -26,3 +26,8 @@ Here is a camera image of AR.Drone 1.0
 This is a camera image of AR.Drone 2.0
 
 ![AR.Drone 2.0 camera image](http://blog-imgs-45.fc2.com/p/u/k/pukulab/360p.jpg)
+
+
+* [Concepts](https://github.com/puku0x/cvdrone/wiki/Concepts)
+* How to build
+* [APIs](https://github.com/puku0x/cvdrone/wiki/APIs)
