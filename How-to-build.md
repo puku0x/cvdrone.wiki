@@ -17,15 +17,16 @@ Let's start developing with CV Drone !
  ![Release build](http://blog-imgs-45.fc2.com/p/u/k/pukulab/release_build.jpg)
 
 5. Connect your AR.Drone.
+
+ ![Wifi](http://blog-imgs-45.fc2.com/p/u/k/pukulab/wifi_ardrone.jpg)
+
 6. Press F5 to run the program.
 
-Here is a camera image of AR.Drone 1.0
+ You can see AR.Drone's camera image immediately.
 
-![AR.Drone 1.0 camera image](http://blog-imgs-45.fc2.com/p/u/k/pukulab/qvga.jpg)
+ ![AR.Drone 2.0 camera image](http://blog-imgs-45.fc2.com/p/u/k/pukulab/360p.jpg)
 
-This is a camera image of AR.Drone 2.0
-
-![AR.Drone 2.0 camera image](http://blog-imgs-45.fc2.com/p/u/k/pukulab/360p.jpg)
+For more details of CV Drone, please see the API reference.
 
 
 * [Concepts](https://github.com/puku0x/cvdrone/wiki/Concepts)
