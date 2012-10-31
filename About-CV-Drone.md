@@ -13,6 +13,6 @@ You can build and play around with OpenCV immediately.
 Have fun !
 
 
-* Concepts
+* About CV Drone
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
 * [APIs](https://github.com/puku0x/cvdrone/wiki/APIs)
