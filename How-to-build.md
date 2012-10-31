@@ -29,6 +29,6 @@ Let's start developing with CV Drone !
 For more details of CV Drone, please see the API reference.
 
 
-* [Concepts](https://github.com/puku0x/cvdrone/wiki/Concepts)
+* [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
 * How to build
 * [APIs](https://github.com/puku0x/cvdrone/wiki/APIs)
