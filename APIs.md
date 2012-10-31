@@ -90,6 +90,6 @@ This page introduces the APIs of CV Drone.
 More details are in ardrone.h.
 
 
-* [Concepts](https://github.com/puku0x/cvdrone/wiki/Concepts)
+* [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
 * APIs
