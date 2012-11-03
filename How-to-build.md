@@ -22,7 +22,7 @@ Let's start developing with CV Drone !
 
 6. Press F5 to run the program.
 
- You can see AR.Drone's camera image immediately.
+ You can see AR.Drone's camera image.
 
  ![AR.Drone 2.0 camera image](http://blog-imgs-45.fc2.com/p/u/k/pukulab/360p.jpg)
 
