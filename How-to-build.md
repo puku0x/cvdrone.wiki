@@ -26,7 +26,7 @@ Let's start developing with CV Drone !
 
  ![AR.Drone 2.0 camera image](http://blog-imgs-45.fc2.com/p/u/k/pukulab/360p.jpg)
 
-For more details, please see the API reference.
+For more details, please see API reference.
 
 
 * [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
