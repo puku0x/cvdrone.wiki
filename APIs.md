@@ -87,7 +87,7 @@ This page introduces the APIs of CV Drone.
 * Reset the Watch-Dog.
 * Not recommended.
 
-More details are in ardrone.h.
+More details of ARDrone class are in ardrone.h.
 
 
 * [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
