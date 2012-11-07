@@ -2,6 +2,8 @@ Let's start developing with CV Drone !
 
 1. Download CV Drone from "Code" page.
 
+ ![Download from github](http://blog-imgs-45.fc2.com/p/u/k/pukulab/download_cvdrone.jpg)
+
 2. Extract Zip file in any directory.
 
  ![Extract CV Drone](http://blog-imgs-45.fc2.com/p/u/k/pukulab/extract_cvdrone.jpg)
