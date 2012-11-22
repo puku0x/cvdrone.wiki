@@ -74,7 +74,7 @@ This page introduces the APIs of CV Drone.
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img0.jpg)
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img1.jpg)
 
-  channel = 2, channel = 3
+  channel = 2, channel = 3 (NOTE: AR.Drone 2.0 doesn't support these channels)
 
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img2.jpg)
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img3.jpg)
