@@ -31,4 +31,4 @@ For more details, please see API reference.
 
 * [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
 * How to build
-* [APIs](https://github.com/puku0x/cvdrone/wiki/APIs)
+* [API reference](https://github.com/puku0x/cvdrone/wiki/API-reference)
