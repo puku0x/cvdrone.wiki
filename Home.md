@@ -3,4 +3,5 @@ Welcome to CV Drone wiki!
 
 * [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
-* [APIs](https://github.com/puku0x/cvdrone/wiki/APIs)
+* [API reference](https://github.com/puku0x/cvdrone/wiki/API-refernce)
+* [FAQ](https://github.com/puku0x/cvdrone/wiki/FAQ)
