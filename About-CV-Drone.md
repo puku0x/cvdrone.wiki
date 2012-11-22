@@ -16,3 +16,4 @@ Have fun !
 * About CV Drone
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
 * [API refernce](https://github.com/puku0x/cvdrone/wiki/API-reference)
+* [FAQ](https://github.com/puku0x/cvdrone/wiki/FAQ)
