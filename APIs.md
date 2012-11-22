@@ -48,6 +48,10 @@ This page introduces the APIs of CV Drone.
 ### ARDrone::landing(void)
 * Land the AR.Drone.
 
+### ARDrone::emergency(void)
+* Emergency stop.
+* Not recommended.
+
 ### ARDrone::move(double vx, double vy, double vr)
 * vx: X velocity [m/s].
 * vy: Y velocity [m/s].
@@ -79,16 +83,16 @@ This page introduces the APIs of CV Drone.
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img2.jpg)
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img3.jpg)
 
+### ARDrone::setAnimation(int id, int duration)
+* id: Flight animation ID
+* duration: Duration [s]
+* Run specified flight animation.
 
 ### ARDrone::setLED(int id, float freq, int duration)
 * id: LED animation ID
 * freq: Frequency [Hz]
 * duration: Duration [s]
 * Run specified LED animation.
-
-### ARDrone::emergency(void)
-* Emergency stop.
-* Not recommended.
 
 ### ARDrone::resetEmergency(void)
 * Reset the emergency stop.
