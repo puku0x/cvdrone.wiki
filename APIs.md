@@ -69,12 +69,12 @@ This page introduces the APIs of CV Drone.
 * channel: Camera channel.
 * Change the camera channel.
 
-  channel = 0 and channel = 1,
+  channel = 0, and channel = 1,
 
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img0.jpg)
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img1.jpg)
 
-  channel = 2 and channel = 3 (AR.Drone 2.0 doesn't support these channels),
+  channel = 2, and channel = 3, AR.Drone 2.0 doesn't support these channels.
 
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img2.jpg)
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img3.jpg)
