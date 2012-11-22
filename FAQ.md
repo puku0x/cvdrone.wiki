@@ -2,7 +2,7 @@ Oh, you had some error ?
 
 This page will help you !
 
-## Q1. Do I need other library to build CV Drone ?
+## Q1. Do I need other libraries or settings to build CV Drone ?
    A1. No. You need only Visual Studio.
 
 ## Q2. Why the file size of cvdrone.zip is very large ?
