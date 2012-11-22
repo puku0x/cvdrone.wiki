@@ -36,7 +36,7 @@ This page will help you !
    A11. Please restart your program or call ARDrone::resetEmergency() function.
 
 ## Q12. How do I get AR.Drone's configurations ?
-   Q12. Sorry, it is not implemented yet.
+   Q13. Sorry, it is not implemented yet. How do I solve it ?
 
 * [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
