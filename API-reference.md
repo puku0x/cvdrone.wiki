@@ -108,3 +108,4 @@ More details of ARDrone class are in ardrone.h.
 * [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
 * API reference
+* [FAQ](https://github.com/puku0x/cvdrone/wiki/FAQ)
