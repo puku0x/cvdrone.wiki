@@ -65,9 +65,20 @@ This page introduces the APIs of CV Drone.
 * Checks AR.Drone is on ground or not.
 * If YES it returns 1, if NO it returns 0.
 
-### ARDrone::setCamera(int mode)
-* mode: Camera channel.
+### ARDrone::setCamera(int channel)
+* channel: Camera channel.
 * Change the camera channel.
+
+  channel= 0, channel = 1
+
+  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img0.jpg)
+  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img1.jpg)
+
+  channel = 2, channel = 3
+
+  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img2.jpg)
+  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img3.jpg)
+
 
 ### ARDrone::setLED(int id, float freq, int duration)
 * id: LED animation ID
