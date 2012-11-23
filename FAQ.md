@@ -27,7 +27,7 @@ This page will help you !
    A8. You can get 720p image by modifying ".\src\ardrone\config.cpp" . Take it easy !
 
 ## Q9. Can I get horizontal and vertical camera image at the same time ?
-   A9. AR.Drone 1.0 can do it. Please use ARDrone::setCamera(2).
+   A9. Only AR.Drone 1.0 can do it. Please use ARDrone::setCamera(2).
 
 ## Q10. My AR.Drone doesn't fly even if I send ARDrone::takeoff() !
    A10. AR.Drone doesn't fly when the battery percentage was less than 20%.
@@ -36,7 +36,7 @@ This page will help you !
    A11. Please restart your program or call ARDrone::resetEmergency() function.
 
 ## Q12. How do I get AR.Drone's configurations ?
-   Q13. Sorry, it is not implemented. I tried before, but finally I couldn't solve it. How should I do ?
+   Q13. I couldn't solve it. How should I do ?
 
 * [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
