@@ -70,18 +70,13 @@ This page introduces the APIs of CV Drone.
 * If YES it returns 1, if NO it returns 0.
 
 ### ARDrone::setCamera(int channel)
-* channel: Camera channel.
+* channel: Camera channel (0-3).
 * Change the camera channel.
 
-  channel = 0, and channel = 1,
-
-  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img0.jpg)
-  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img1.jpg)
-
-  channel = 2, and channel = 3, AR.Drone 2.0 doesn't support these channels.
-
-  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img2.jpg)
-  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img3.jpg)
+  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img0s.jpg)
+  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img1s.jpg)
+  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img2s.jpg)
+  ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img3s.jpg)
 
 ### ARDrone::setAnimation(int id, int duration)
 * id: Flight animation ID
