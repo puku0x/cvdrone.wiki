@@ -1,6 +1,4 @@
-Oh, you had some error ?
-
-This page will help you !
+Wow, you had some error ? This page will help you.
 
 ## Q1. Do I need other libraries or settings to build CV Drone ?
    A1. No. You need only Visual Studio.
