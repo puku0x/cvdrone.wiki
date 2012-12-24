@@ -5,3 +5,8 @@ Welcome to CV Drone wiki!
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
 * [API reference](https://github.com/puku0x/cvdrone/wiki/API-reference)
 * [FAQ](https://github.com/puku0x/cvdrone/wiki/FAQ)
+
+Contact
+
+* E-mail : ![gmail](http://blog-imgs-43.fc2.com/p/u/k/pukulab/puku_addr.jpg)
+* Twitter : ![twitter](http://blog-imgs-43.fc2.com/p/u/k/pukulab/puku_twitter.jpg)
