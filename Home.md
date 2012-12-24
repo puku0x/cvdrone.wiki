@@ -9,3 +9,4 @@ Welcome to CV Drone wiki!
 Contact
 
 * E-mail : ![gmail](http://blog-imgs-43.fc2.com/p/u/k/pukulab/puku_addr.jpg)
+* Twitter : ![twitter](http://blog-imgs-43.fc2.com/p/u/k/pukulab/puku_twitter.jpg)
