@@ -13,7 +13,9 @@ You can build and play around with OpenCV immediately.
 Have fun !
 
 
-* About CV Drone
+>
+- About
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
-* [API refernce](https://github.com/puku0x/cvdrone/wiki/API-reference)
+* [API reference](https://github.com/puku0x/cvdrone/wiki/API-reference)
 * [FAQ](https://github.com/puku0x/cvdrone/wiki/FAQ)
+* [Contact](https://github.com/puku0x/cvdrone/wiki/Contact)
