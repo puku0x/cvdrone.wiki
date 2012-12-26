@@ -36,7 +36,9 @@ Wow, you had some error ? This page will help you.
 ## Q12. How do I get AR.Drone's configurations ?
    Q13. I couldn't solve it. How should I do ?
 
-* [About CV Drone](https://github.com/puku0x/cvdrone/wiki/About-CV-Drone)
+>
+- [About](https://github.com/puku0x/cvdrone/wiki/About)
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
-* [API reference](https://github.com/puku0x/cvdrone/wiki/API-refernce)
+* [API reference](https://github.com/puku0x/cvdrone/wiki/API-reference)
 * FAQ
+* [Contact](https://github.com/puku0x/cvdrone/wiki/Contact)
