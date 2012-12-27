@@ -94,7 +94,7 @@ This page introduces the APIs of CV Drone.
 * You should set a USB key with > 100MB to your drone.
 * This function is only for AR.Drone 2.0.
 
-### void ARDrone::stopVideoRecord(void)
+### ARDrone::stopVideoRecord(void)
 * Stop recording video.
 * This function is only for AR.Drone 2.0.
 
