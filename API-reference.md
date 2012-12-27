@@ -89,6 +89,15 @@ This page introduces the APIs of CV Drone.
 * duration: Duration [s]
 * Run specified LED animation.
 
+### ARDrone::startVideoRecord(void)
+* Start recording video in a USB key.
+* You should set a USB key with > 100MB to your drone.
+* This function is only for AR.Drone 2.0.
+
+### void ARDrone::stopVideoRecord(void)
+* Stop recording video.
+* This function is only for AR.Drone 2.0.
+
 ### ARDrone::resetEmergency(void)
 * Reset the emergency stop.
 * Not recommended.
