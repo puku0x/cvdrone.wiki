@@ -1,4 +1,4 @@
-You can contact the author.
+You can make contact with the author.
 
 * E-mail : ![gmail](http://blog-imgs-43.fc2.com/p/u/k/pukulab/puku_addr.jpg)
 * Twitter : ![twitter](http://blog-imgs-43.fc2.com/p/u/k/pukulab/puku_twitter.jpg)
