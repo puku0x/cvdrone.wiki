@@ -41,4 +41,3 @@ Wow, you had some error ? This page will help you.
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
 * [API reference](https://github.com/puku0x/cvdrone/wiki/API-reference)
 * FAQ
-* [Contact](https://github.com/puku0x/cvdrone/wiki/Contact)
