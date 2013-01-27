@@ -31,10 +31,13 @@ Wow, you had some error ? This page will help you.
    A10. AR.Drone doesn't fly when the battery percentage was less than 20%.
 
 ## Q11. How to unlock the emergency stop ?
-   A11. Please restart your program or call ARDrone::resetEmergency() function.
+   A11. Please restart your program or place your AR.Drone on a flat plane.
 
-## Q12. How do I get AR.Drone's configurations ?
-   Q13. I couldn't solve it. How should I do ?
+## Q12. Does CV Drone supports SIFT of SURF ?
+   A12. No. Neither is supported because of patents.
+
+## Q13. How do I get AR.Drone's configurations ?
+   Q14. I couldn't solve it yet. How should I do ?
 
 >
 - [About](https://github.com/puku0x/cvdrone/wiki/About)
