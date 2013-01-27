@@ -98,7 +98,7 @@ This page introduces the APIs of CV Drone.
 * Stop recording video.
 * This function is only for AR.Drone 2.0.
 
-More details of ARDrone class are in ardrone.h.
+For more details of ARDrone class, please see [ardrone.h](https://github.com/puku0x/cvdrone/blob/master/src/ardrone/ardrone.h).
 
 >
 - [About](https://github.com/puku0x/cvdrone/wiki/About)
