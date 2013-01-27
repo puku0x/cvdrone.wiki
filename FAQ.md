@@ -33,8 +33,8 @@ Wow, you had some error ? This page will help you.
 ## Q11. How to unlock the emergency stop ?
    A11. Please restart your program or place your AR.Drone on a flat plane.
 
-## Q12. Does CV Drone supports SIFT of SURF ?
-   A12. No. Neither is supported because of patents.
+## Q12. Does CV Drone support SIFT of SURF ?
+   A12. No. Neither is supported because of their patents.
 
 ## Q13. How do I get AR.Drone's configurations ?
    Q14. I couldn't solve it yet. How should I do ?
