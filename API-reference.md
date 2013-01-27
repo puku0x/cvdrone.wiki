@@ -21,13 +21,13 @@ This page introduces the APIs of CV Drone.
 * Obtains AR.Drone's version.
 
 ### ARDrone::getRoll(void)
-* Obtains AR.Drone's role angle (around the X-axis).
+* Obtains AR.Drone's role angle (around X-axis).
 
 ### ARDrone::getPitch(void)
-* Obtains AR.Drone's pitch angle (around the Y-axis).
+* Obtains AR.Drone's pitch angle (around Y-axis).
 
 ### ARDrone::getYaw(void)
-* Obtains AR.Drone's yaw angle (around the Z-axis).
+* Obtains AR.Drone's yaw angle (around Z-axis).
 
 ### ARDrone::getAltitude(void)
 * Obtains AR.Drone's altitude.
