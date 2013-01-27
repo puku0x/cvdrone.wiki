@@ -98,14 +98,6 @@ This page introduces the APIs of CV Drone.
 * Stop recording video.
 * This function is only for AR.Drone 2.0.
 
-### ARDrone::resetEmergency(void)
-* Reset the emergency stop.
-* Not recommended.
-
-### ARDrone::resetWatchDog(void)
-* Reset the Watch-Dog.
-* Not recommended.
-
 More details of ARDrone class are in ardrone.h.
 
 >
@@ -113,4 +105,3 @@ More details of ARDrone class are in ardrone.h.
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
 * API reference
 * [FAQ](https://github.com/puku0x/cvdrone/wiki/FAQ)
-* [Contact](https://github.com/puku0x/cvdrone/wiki/Contact)
