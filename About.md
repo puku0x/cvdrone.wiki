@@ -1,5 +1,7 @@
 CV Drone is designed for AR.Drone beginners.
 
+![AR.Drone 2.0](http://blog-imgs-45.fc2.com/p/u/k/pukulab/ardrone.jpg)
+
 Features:
 * Simple & Clean.
 * Easy to build with Visual C++ 2005/2008/2010/2012.
@@ -8,7 +10,7 @@ Features:
 
 You can build and play around with OpenCV immediately.
 
-![AR.Drone 2.0](http://blog-imgs-45.fc2.com/p/u/k/pukulab/ardrone.jpg)
+![Smaple](http://blog-imgs-43.fc2.com/p/u/k/pukulab/30lines_sample.jpg)
 
 Have fun !
 
