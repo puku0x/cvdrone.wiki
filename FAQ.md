@@ -12,7 +12,7 @@ Wow, you had some error ? This page will help you.
 ## Q4. VS2010 says there is an error : link 1223 ?COFF?. What is this ?
    A4. It is an error of linking ".Net Framework" objects. Please uninstall ".Net Framework 4.5" and install "4.0".
 
-## Q5. How do I zap the camera channel ?
+## Q5. How can I change the camera channel ?
    A5. You shold use ARDrone::setCamera() function to change the camera channel.
 
 ## Q6. I can't change AR.Drone 2.0 camera to channel 2 and 3 !
@@ -36,10 +36,10 @@ Wow, you had some error ? This page will help you.
 ## Q12. Does CV Drone support SIFT of SURF ?
    A12. No. Neither is supported because of their patents.
 
-## Q13. How can I implement an autonomous algorithm to my AR.Drone ?
+## Q13. Please implement an autonomous algorithm to CV Drone.
    A13. Do it yourself, idiot. I'll cheer you up.
 
-## Q14. How do I get AR.Drone's configurations ?
+## Q14. How can I get AR.Drone's configurations ?
    A14. I couldn't solve it yet. I don't know how should I do.
 
 >
