@@ -36,8 +36,11 @@ Wow, you had some error ? This page will help you.
 ## Q12. Does CV Drone support SIFT of SURF ?
    A12. No. Neither is supported because of their patents.
 
-## Q13. How do I get AR.Drone's configurations ?
-   Q14. I couldn't solve it yet. How should I do ?
+## Q13. How can I implement an autonomous algorithm to my AR.Drone ?
+   A13. Do it yourself, idiot. I'll cheer you up.
+
+## Q14. How do I get AR.Drone's configurations ?
+   A14. I couldn't solve it yet. I don't know how should I do.
 
 >
 - [About](https://github.com/puku0x/cvdrone/wiki/About)
