@@ -89,14 +89,16 @@ This page introduces the APIs of CV Drone.
 * duration: Duration [s]
 * Run specified LED animation.
 
-### ARDrone::startVideoRecord(void)
+### ARDrone::setVideoRecord(bool activate)
+* activate: Start/stop recording
 * Start recording video in a USB key.
 * You should set a USB key with > 100MB to your drone.
 * This function is only for AR.Drone 2.0.
 
-### ARDrone::stopVideoRecord(void)
-* Stop recording video.
-* This function is only for AR.Drone 2.0.
+### ARDrone::setOutdoorMode(bool activate)
+* activate: Enable/disable outdoor mode
+* Change current mode to outdoor mode.
+
 
 For more details of ARDrone class, please see [ardrone.h](https://github.com/puku0x/cvdrone/blob/master/src/ardrone/ardrone.h).
 
