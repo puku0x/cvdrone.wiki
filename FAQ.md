@@ -40,7 +40,7 @@ Wow, you had some error ? This page will help you.
    A13. Do it yourself, idiot. I'll cheer you up.
 
 ## Q14. How can I get AR.Drone's configurations ?
-   A14. I couldn't solve it yet. I don't know how should I do.
+   A14. Please wait. I'll implement dumping configurations in next commit#22.
 
 >
 - [About](https://github.com/puku0x/cvdrone/wiki/About)
