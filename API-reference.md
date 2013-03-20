@@ -2,15 +2,16 @@ This page introduces the APIs of CV Drone.
 
 ### ARDrone::open(const char *ardrone_addr)
 * ardrone_addr: IP adrress of AR.Drone.
-* Initialize the AR.Drone.
+* Initializes the AR.Drone.
 * When it succeed it returns 1, if it failed it returns 0.
 
 ### ARDrone::update(void)
 * Updates all datas of the AR.Drone.
 * When it succeed it returns 1, if it failed it returns 0.
+* **NOTE: Will be omitted.**
 
 ### ARDrone::close(void)
-* Finalize the AR.Drone.
+* Finalizes the AR.Drone.
 * This function is automatically called.
 
 ### ARDrone::getImage(void)
@@ -43,10 +44,10 @@ This page introduces the APIs of CV Drone.
 * Obtains AR.Drone's battery percentage.
 
 ### ARDrone::takeoff(void)
-* Take off the AR.Drone.
+* Takes off the AR.Drone.
 
 ### ARDrone::landing(void)
-* Land the AR.Drone.
+* Lands the AR.Drone.
 
 ### ARDrone::emergency(void)
 * Emergency stop.
@@ -56,14 +57,14 @@ This page introduces the APIs of CV Drone.
 * vx: X velocity [m/s].
 * vy: Y velocity [m/s].
 * vr: Rotational speed [rad/s].
-* Move the AR.Drone in 2D plane.
+* Moves the AR.Drone in 2D plane.
 
 ### ARDrone::move3D(double vx, double vy, double vz, double vr)
 * vx: X velocity [m/s].
 * vy: Y velocity [m/s].
 * vz: Z velocity [m/s].
 * vr: Rotational speed [rad/s].
-* Move the AR.Drone in 3D space.
+* Moves the AR.Drone in 3D space.
 
 ### ARDrone::onGround(void)
 * Checks AR.Drone is on ground or not.
@@ -71,7 +72,7 @@ This page introduces the APIs of CV Drone.
 
 ### ARDrone::setCamera(int channel)
 * channel: Camera channel (0-3).
-* Change the camera channel.
+* Changes the camera channel.
 
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img0s.jpg)
   ![Horizontal Camera](http://blog-imgs-45.fc2.com/p/u/k/pukulab/img1s.jpg)
@@ -81,23 +82,24 @@ This page introduces the APIs of CV Drone.
 ### ARDrone::setAnimation(int id, int duration)
 * id: Flight animation ID
 * duration: Duration [s]
-* Run specified flight animation.
+* Runs specified flight animation.
 
 ### ARDrone::setLED(int id, float freq, int duration)
 * id: LED animation ID
 * freq: Frequency [Hz]
 * duration: Duration [s]
-* Run specified LED animation.
+* Runs specified LED animation.
 
 ### ARDrone::setVideoRecord(bool activate)
 * activate: Start/stop recording
-* Start recording video in a USB key.
+* Starts recording video in a USB key.
 * You should set a USB key with > 100MB to your drone.
 * This function is only for AR.Drone 2.0.
 
 ### ARDrone::setOutdoorMode(bool activate)
 * activate: Enable/disable outdoor mode
-* Change current mode to outdoor mode.
+* Changes current mode to outdoor mode.
+* **NOTE: This is an experimental function.**
 
 
 For more details of ARDrone class, please see [ardrone.h](https://github.com/puku0x/cvdrone/blob/master/src/ardrone/ardrone.h).
