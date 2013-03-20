@@ -37,7 +37,7 @@ Wow, you had some error ? This page will help you.
    A12. No. Neither is supported because of their patents.
 
 ## Q13. Please implement an autonomous algorithm to CV Drone.
-   A13. Do it yourself, idiot. I'll cheer you up.
+   A13. You can do it by yourself. Why not ?
 
 ## Q14. How can I get AR.Drone's configurations ?
    A14. Please wait. I'll implement dumping configurations in next commit#22.
