@@ -18,7 +18,7 @@ Let's start developing with CV Drone !
 
 5. Connect your AR.Drone.
 
- ![Wifi](http://blog-imgs-45.fc2.com/p/u/k/pukulab/wifi_ardrone.jpg)
+ ![Wifi](http://blog-imgs-45.fc2.com/p/u/k/pukulab/wifi_ardrone_connect.jpg)
 
 6. Press F5 to run the program.
 
