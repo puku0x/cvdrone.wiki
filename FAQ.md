@@ -19,7 +19,7 @@ Wow, you had some error ? This page will help you.
    A6. The firmware of AR.Drone 1.0 doesn't support sending 640x480 image.
 
 ## Q7. I want to get 720p image from AR.Drone 2.0 !
-   A7. You can get 720p image by modifying ".\src\ardrone\config.cpp" . Take it easy !
+   A7. You can get 720p image by modifying ".\src\ardrone\command.cpp" . Take it easy !
 
 ## Q8. Can I get horizontal and vertical camera image at the same time ?
    A8. Only AR.Drone 1.0 can do it. Please use ARDrone::setCamera(2).
@@ -36,6 +36,12 @@ Wow, you had some error ? This page will help you.
 ## Q12. Does CV Drone support SIFT or SURF ?
    A12. No. Neither is supported because of their patents.
 
+## Q13. I want to get raw NAVDATA ! How should I do !!
+   A13. You should configure "general:navdata_demo" to "FALSE please see ".\src\ardrone\navdata.cpp".
+
+## Q14. What is CV Drone's coordinate system ?
+   A14. Here, right-handed coordinate system. CV Drone uses modified one.
+   ![coordinate system](http://blog-imgs-45.fc2.com/p/u/k/pukulab/coordinate_system.jpg)
 
 >
 - [About](https://github.com/puku0x/cvdrone/wiki/About)
