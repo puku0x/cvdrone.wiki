@@ -36,7 +36,7 @@ This page introduces the APIs of CV Drone.
 ### ARDrone::getVelocity(double *vx, double *vy, double *vz)
 * *vx: The pointer to X (Front side of AR.Drone) velocity.
 * *vy: The pointer to Y (Left  side of AR.Drone) velocity.
-* *vz: The pointer to Z (Upper side of AR.Drone) velocity.
+* *vz: The pointer to Z (Upper side of AR.Drone) velocity (always 0.0).
 * Obtains AR.Drone's velocities.
 * This function returns a norm[m/s] of velocity vectors.
 
