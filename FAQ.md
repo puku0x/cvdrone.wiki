@@ -3,10 +3,10 @@ Wow, you had some error ? This page will help you.
 ## Q1. Do I need other libraries or settings to build CV Drone ?
    A1. No. You need only Visual Studio.
 
-## Q2. Why this program need all version of OpenCV libraries ?
+## Q2. Why this program needs all versions of OpenCV ?
    A2. Because some OpenCV 2.x functions which use std::vector<> for their argument need the same version of STL.
 
-## Q3. VS2010 says there is an error : link 1223 ?COFF?. What is this ?
+## Q3. VS2010 told an error : link 1223 ?COFF?. What is this ?
    A3. It is an error of linking ".Net Framework" objects. Please uninstall ".Net Framework 4.5" and install "4.0".
 
 ## Q4. How can I change the camera channel ?
@@ -21,7 +21,7 @@ Wow, you had some error ? This page will help you.
 ## Q7. I want to get 720p image from AR.Drone 2.0 !
    A7. You can get 720p image by modifying ".\src\ardrone\command.cpp" . Take it easy !
 
-## Q8. Can I get horizontal and vertical camera image at the same time ?
+## Q8. Can I get horizontal and vertical camera image at once ?
    A8. Only AR.Drone 1.0 can do it. Please use ARDrone::setCamera(2).
 
 ## Q9. Why my drone's Vx,Vy,Vz,Altitude are all 0.0 ?
