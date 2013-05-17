@@ -108,4 +108,4 @@ For more details of ARDrone class, please see [ardrone.h](https://github.com/puk
 - [About](https://github.com/puku0x/cvdrone/wiki/About)
 * [How to build](https://github.com/puku0x/cvdrone/wiki/How-to-build)
 * API reference
-* [FAQ](https://github.com/puku0x/cvdrone/wiki/FAQ)
+* [FAQ](https://github.com/puku0x/cvdrone/wiki/FAQ)  juan Cerquera
