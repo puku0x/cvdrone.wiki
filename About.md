@@ -7,7 +7,7 @@ Features:
 * Easy to build with Visual C++ 2005/2008/2010/2012.
 * Supports both AR.Drone 1.0 and AR.Drone 2.0.
 * With some OpenCV samples.
-* **!!NEW!! Supports Windows / Macintosh / Linux . **
+* **[!!NEW!!] Supports Windows / Macintosh / Linux .**
 
 You can build and play around with OpenCV immediately.
 
