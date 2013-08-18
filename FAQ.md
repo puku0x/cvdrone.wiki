@@ -1,7 +1,7 @@
 Wow, you had some error ? This page will help you.
 
 ## Q1. Do I need other libraries or settings to build CV Drone ?
-   A1. No. You need only Visual Studio.
+   A1. You need only Visual Studio in case you build it on Windows. On Mac/Linux, you should install FFmpeg and OpenCV.
 
 ## Q2. Why this program needs all versions of OpenCV ?
    A2. Because some OpenCV 2.x functions which use std::vector<> for their argument need the same version of STL.
