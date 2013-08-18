@@ -37,7 +37,7 @@ Wow, you had some error ? This page will help you.
    A12. No. Neither is supported because of their patents.
 
 ## Q13. I want to get raw NAVDATA ! How should I do !!
-   A13. You should configure "general:navdata_demo" to "FALSE please see ".\src\ardrone\navdata.cpp".
+   A13. You should configure "general:navdata_demo" to "FALSE". Please see ".\src\ardrone\navdata.cpp".
 
 ## Q14. What is CV Drone's coordinate system ?
    A14. Here, right-handed coordinate system. CV Drone uses modified one.
