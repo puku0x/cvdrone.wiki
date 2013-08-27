@@ -1,6 +1,4 @@
-Wow, you had some error ? 
-
-This page will help you.
+Having some error ? This page will help you !
 
 ## Q1. Do I need other libraries or settings to build CV Drone ?
    A1. You need only Visual Studio in case you build it on Windows. On Mac/Linux, you should install FFmpeg and OpenCV.
@@ -41,8 +39,11 @@ This page will help you.
 ## Q13. I want to get raw NAVDATA ! How should I do !!
    A13. You should configure "general:navdata_demo" to "FALSE". Please see ".\src\ardrone\navdata.cpp".
 
-## Q14. What is CV Drone's coordinate system ?
-   A14. Here, right-handed coordinate system. CV Drone uses modified one.
+## Q14. Why the video stream wasn't saved in my USB ?
+   A14. You should call setVideoRecord(false) in the end of the recording.
+
+## Q15. What is CV Drone's coordinate system ?
+   A15. Here, right-handed coordinate system. CV Drone uses modified one.
    ![coordinate system](http://blog-imgs-45.fc2.com/p/u/k/pukulab/coordinate_system.jpg)
 
 >
