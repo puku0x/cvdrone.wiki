@@ -109,6 +109,8 @@ This page introduces the APIs of CV Drone.
 * activate: Start/stop recording
 * Starts recording video in a USB key.
 * You should set a USB key with > 100MB to your drone.
+* Don't forget calling setVideoRecord(false) at the end of recording.
+* You should disconnect AR.Drone first, when the video was not saved to USB.
 * This function is only for AR.Drone 2.0.
 
 ### ARDrone::setOutdoorMode(bool activate)
