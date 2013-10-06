@@ -96,7 +96,7 @@ This page introduces the APIs of CV Drone.
 
 ### ARDrone::setAnimation(int id, int duration)
 * id: Flight animation ID (0-20)
-* duration: Duration [s]
+* duration: Duration [ms]
 * Runs specified flight animation.
 
 ### ARDrone::setLED(int id, float freq, int duration)
