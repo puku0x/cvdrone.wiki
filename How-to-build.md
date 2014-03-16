@@ -74,6 +74,8 @@ Let's start developing with CV Drone !
 
   `$ sudo apt-get install libopencv-dev`
 
+  NOTE: You may need `$ sudo apt-get install build-essential` for g++.
+
 4. Go to linux directory and execute the makefile.
 
   `$ cd cvdrone-master/build/linux`
