@@ -33,6 +33,7 @@ Let's start developing with CV Drone !
 2. Extract the .zip file in any directory.
 
 3. Install FFmpeg and OpenCV by MacPorts.
+  `$ sudo port selfupdate`
 
   `$ sudo port install opencv`
 
