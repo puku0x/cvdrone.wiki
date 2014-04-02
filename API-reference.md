@@ -16,7 +16,7 @@ This page introduces the APIs of CV Drone.
 
 ### ARDrone::getImage(void)
 * Obtains a frame from the camera of AR.Drone.
-* When it succeed it returns IplImage*, if it failed it returns NULL.
+* When it succeed it returns cv::Mat or IplImage*, if it failed it returns an empty cv::Mat() or NULL.
 
 ### ARDrone::getVersion(void)
 * Obtains AR.Drone's version.
