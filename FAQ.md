@@ -7,7 +7,7 @@ Having some error ? This page will help you !
    A2. Because some OpenCV 2.x functions which use std::vector<> for their argument need the same version of STL.
 
 ## Q3. VS2010 told an error : link 1223 ?COFF?. What is this ?
-   A3. It is an error of linking ".Net Framework" objects. Please uninstall ".Net Framework 4.5" and install "4.0".
+   A3. It is an error of linking ".Net Framework" objects. Please install Visual Studio 2010 SP1.
 
 ## Q4. How can I change the camera channel ?
    A4. You shold use ARDrone::setCamera() function to change the camera channel.
@@ -36,7 +36,7 @@ Having some error ? This page will help you !
 ## Q12. Does CV Drone support SIFT or SURF ?
    A12. No. Neither is supported because of their patents.
 
-## Q13. I want to get raw NAVDATA ! How should I do !!
+## Q13. I want to get all NAVDATAs ! How should I do !!
    A13. You should configure "general:navdata_demo" to "FALSE". Please see ".\src\ardrone\navdata.cpp".
 
 ## Q14. Why the video stream wasn't saved in my USB ?
