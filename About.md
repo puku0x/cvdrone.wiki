@@ -4,10 +4,10 @@ CV Drone (= OpenCV + AR.Drone) is designed for AR.Drone beginners.
 
 Features:
 * Simple & Clean.
-* Easy to build with Visual C++ 2005/2008/2010/2012.
+* Easy to build with Visual C++ 2008/2010/2012/2013.
 * Supports both AR.Drone 1.0 and AR.Drone 2.0.
+* Supports Windows / Macintosh / Linux .
 * With some OpenCV samples.
-* **[!!NEW!!] Supports Windows / Macintosh / Linux .**
 
 You can build and play around with OpenCV immediately.
 
