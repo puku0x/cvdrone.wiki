@@ -25,7 +25,7 @@ Having some error ? This page will help you !
    A8. Only AR.Drone 1.0 can do it. Please use ARDrone::setCamera(2).
 
 ## Q9. Why my drone's Vx,Vy,Vz,Altitude are all 0.0 ?
-   A9. They (except Vz) will change after you took your AR.Drone off.
+   A9. They (except Vz) change during your AR.Drone is flying.
 
 ## Q10. My AR.Drone doesn't fly even if I send ARDrone::takeoff() !
    A10. AR.Drone doesn't fly when the battery percentage was less than 20%.
