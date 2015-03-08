@@ -76,6 +76,8 @@ Let's start developing with CV Drone !
 
   `$ sudo apt-get install libopencv-dev`
 
+  NOTE: Do '$ sudo apt-get install libav-tools' if ffmpeg is not available. (true for recent ubuntu releases due to a rename of the packages)
+
   NOTE: You may need `$ sudo apt-get install build-essential` for g++.
 
 4. Go to linux directory and execute the makefile.
