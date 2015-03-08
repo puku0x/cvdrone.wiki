@@ -39,7 +39,7 @@ Let's start developing with CV Drone !
   `$ sudo port install opencv`
 
   `$ sudo port install ffmpeg`
-
+  
   NOTE: You may need to set PATHs to build.
 
   `$ export LIBRARY_PATH=/opt/local/lib:$LIBRARY_PATH`
