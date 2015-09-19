@@ -34,7 +34,7 @@ Having some error ? This page will help you !
    A11. Please put your AR.Drone on a flat plane and restart the program.
 
 ## Q12. Does CV Drone support SIFT or SURF ?
-   A12. No. Neither is supported because of their patents.
+   A12. No. Neither of them are supported because of their patents.
 
 ## Q13. I want to get all NAVDATAs ! How should I do !!
    A13. You should configure "general:navdata_demo" to "FALSE". Please see ".\src\ardrone\navdata.cpp".
