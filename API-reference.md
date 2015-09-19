@@ -8,7 +8,7 @@ This page introduces the APIs of CV Drone.
 ### ARDrone::update(void)
 * Updates all datas of the AR.Drone.
 * When it succeed it returns 1, if it failed it returns 0.
-* **NOTE: Only for backward compatibility. Will be omitted.**
+* **NOTE: Only for backward compatibility.**
 
 ### ARDrone::close(void)
 * Finalizes the AR.Drone.
@@ -118,6 +118,9 @@ This page introduces the APIs of CV Drone.
 * Changes current mode to outdoor mode.
 * **NOTE: This is an experimental function.**
 
+### ARDrone::willGetNewImage(void)
+* Checks whether the video thread has received a new image since the last getImage().
+* **NOTE: This is an experimental function.**
 
 For more details of ARDrone class, please see [ardrone.h](https://github.com/puku0x/cvdrone/blob/master/src/ardrone/ardrone.h).
 
