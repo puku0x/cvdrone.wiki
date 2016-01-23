@@ -34,9 +34,9 @@ Let's start hacking your drone with CV Drone !
 
 3. Install FFmpeg and OpenCV by MacPorts.
 
-  `$ brew update
+  `$ brew update`
 
-  `$ brew install ffmpeg
+  `$ brew install ffmpeg`
 
   `$ brew tap homebrew /science`
 
