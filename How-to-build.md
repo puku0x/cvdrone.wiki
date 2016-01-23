@@ -101,8 +101,6 @@ Let's start hacking your drone with CV Drone !
 
   `$ ./test.a`
 
- ![AR.Drone 2.0 camera image](http://blog-imgs-43.fc2.com/p/u/k/pukulab/360p_mac.jpg)
-
 ## For Linux
 1. Download CV Drone from "Code" page.
 
