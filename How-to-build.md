@@ -54,7 +54,7 @@ Let's start hacking your drone with CV Drone !
 
 4. Go to linux directory and execute the makefile.
 
-  `$ cd cvdrone-master/build/linux`
+  `$ cd cvdrone-master/build/unix`
 
   `$ make`
 
@@ -91,7 +91,7 @@ Let's start hacking your drone with CV Drone !
 
 4. Go to linux directory and execute the makefile.
 
-  `$ cd cvdrone-master/build/linux`
+  `$ cd cvdrone-master/build/unix`
 
   `$ make`
 
@@ -118,7 +118,7 @@ Let's start hacking your drone with CV Drone !
 
 4. Go to linux directory and execute the makefile.
 
-  `$ cd cvdrone-master/build/linux`
+  `$ cd cvdrone-master/build/unix`
 
   `$ make`
 
