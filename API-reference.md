@@ -22,21 +22,21 @@ This page introduces the APIs of CV Drone.
 * Obtains AR.Drone's version.
 
 ### ARDrone::getRoll(void)
-* Obtains AR.Drone's role angle (around X-axis).
+* Obtains AR.Drone's role angle [rad]
 
 ### ARDrone::getPitch(void)
-* Obtains AR.Drone's pitch angle (around Y-axis).
+* Obtains AR.Drone's pitch angle [radian].
 
 ### ARDrone::getYaw(void)
-* Obtains AR.Drone's yaw angle (around Z-axis).
+* Obtains AR.Drone's yaw angle [radian].
 
 ### ARDrone::getAltitude(void)
-* Obtains AR.Drone's altitude.
+* Obtains AR.Drone's altitude [m].
 
 ### ARDrone::getVelocity(double *vx, double *vy, double *vz)
-* *vx: The pointer to X (Front side of AR.Drone) velocity.
-* *vy: The pointer to Y (Left  side of AR.Drone) velocity.
-* *vz: The pointer to Z (Upper side of AR.Drone) velocity (always 0.0).
+* *vx: The pointer to X (Front side of AR.Drone) velocity [m/s].
+* *vy: The pointer to Y (Left  side of AR.Drone) velocity [m/s].
+* *vz: The pointer to Z (Upper side of AR.Drone) velocity [m/s].
 * Obtains AR.Drone's velocities.
 * This function returns a norm[m/s] of velocity vectors.
 
